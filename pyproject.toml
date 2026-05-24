@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ois_bootstrap"
+version = "1.0.0"
+description = "OIS curve bootstrapping toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Dan Allouche" }]
+keywords = ["finance", "yield-curve", "bootstrapping", "OIS", "ESTR", "interpolation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "numpy>=1.24",
+    "python-dateutil>=2.8",
+    "matplotlib>=3.7",
+]
+
+[project.scripts]
+ois-bootstrap = "ois_bootstrap.cli:main"
+
+[project.gui-scripts]
+ois-bootstrap-gui = "ois_bootstrap.gui:main"
+
+[tool.setuptools]
+packages = ["ois_bootstrap"]
+
+[tool.setuptools.package-data]
+ois_bootstrap = ["py.typed"]

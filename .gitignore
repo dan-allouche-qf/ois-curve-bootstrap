@@ -1,0 +1,71 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+.python-version
+
+# Test / coverage
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.ruff_cache/
+.tox/
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+.ipynb_checkpoints/
+
+# Secrets / environment
+.env
+.env.local
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated / artefacts
+*.zip
+curve.json
+curve.csv
+*.log
+
+# mypy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
